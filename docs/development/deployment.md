@@ -120,7 +120,6 @@ After the iframe loads, and whenever a reviewer changes their overlay settings, 
   "type": "customControl",
   "blur": 0,
   "grayscale": false,
-  "shouldTranslate": false,
   "sepia": false
 }
 ```

@@ -122,7 +122,6 @@ export function integrationForSignalType(type: SignalType | string) {
     case 'AGGREGATION':
     case 'CUSTOM':
     case 'GEO_CONTAINED_WITHIN':
-    case 'GOOGLE_CLOUD_TRANSLATE_MODEL':
     case 'IMAGE_CLIP_MATCH':
     case 'VIDEO_CLIP_MATCH':
     case 'IMAGE_SIMILARITY_DOES_NOT_MATCH':
